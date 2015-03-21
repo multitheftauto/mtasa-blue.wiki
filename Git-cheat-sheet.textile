@@ -1,0 +1,34 @@
+Here are some quick use cases for users of the git command-line tool. Use this as a quick reference guide if you're looking for specific actions.
+
+Be sure to check out the "Git in a Nutshell":http://www.chem.helsinki.fi/~jonas/git_guides/HTML/git_guide/ guide as well.
+
+h3. Creating a local copy of a remote branch
+
+Creates a local copy of a remote branch (e.g. "untested"). This can be useful if you want to switch to another branch, as only the default branch (e.g. "merge") is checked out by default. This creates and switches to your new local branch "untested" (based on the remote branch of the same name) and pulls in the latest changes.
+
+bc. git checkout --track -b untested origin/untested
+git pull origin untested
+
+h3. Pulling the latest changes from multitheftauto/multitheftauto
+
+If you want to stay up-to-date with the latest development you will want to pull in the latest changes from our multitheftauto/multitheftauto repository into your local repository.
+
+bc. git pull git://github.com/multitheftauto/multitheftauto.git merge
+
+h3. Resetting your local branch to the latest on GitHub
+
+Sometimes you just want to discard all your local changes and reset to the latest HEAD on your GitHub remote repository. Here's how to do it for the "merge" branch.
+
+bc. git fetch origin merge
+git reset --hard FETCH_HEAD
+
+h3. Picking out individual commits from another branch
+
+More information here: "git ready - pick out individual commits":http://www.gitready.com/intermediate/2009/03/04/pick-out-individual-commits.html
+
+h3. Checking out a tag
+
+If you want to check out a tag (e.g. _1.0.3-Release_), do the following:
+
+bc. git pull
+git checkout -b 1.0.3-Release tags/1.0.3-Release
