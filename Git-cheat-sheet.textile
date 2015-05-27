@@ -9,11 +9,11 @@ Creates a local copy of a remote branch (e.g. "untested"). This can be useful if
 bc. git checkout --track -b untested origin/untested
 git pull origin untested
 
-h3. Pulling the latest changes from multitheftauto/multitheftauto
+h3. Pulling the latest changes from multitheftauto/mtasa-blue
 
 If you want to stay up-to-date with the latest development you will want to pull in the latest changes from our multitheftauto/multitheftauto repository into your local repository.
 
-bc. git pull git://github.com/multitheftauto/multitheftauto.git merge
+bc. git pull git://github.com/multitheftauto/mtasa-blue.git merge
 
 h3. Resetting your local branch to the latest on GitHub
 
