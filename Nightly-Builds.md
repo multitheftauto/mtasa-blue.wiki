@@ -27,7 +27,7 @@ First off you should download the latest available nightly build.
 Step 2: Download the run dependencies
 ---------------------------------------
 You must also download and install run dependencies.  These are files which are required by MTA to run, but usually do not change and therefore are not included in the nightly build.
-  * You can find the latest available data archive **[here.](http://code.google.com/p/mtasa-blue/downloads/list?q=label:Data)**
+  * You can find the latest available data archive **[here](http://mirror.mtasa.com/mtasa/data/)**.
   * Run the installer, ensuring it correctly points to your MTA: San Andreas installation directory.
 
 _Run dependencies rarely need to be updated.  If your build starts malfunctioning for any reason it may be because you need to update your dependencies.  They are updated whenever needed._
@@ -36,7 +36,7 @@ Step 3: Download the latest resources
 ---------------------------------------
 The latest resources are also available.   These components are only required if you wish to run a server or the map editor.  Default resources from previous versions of MTASA are outdated, and will not function.
   * You should pick the resource archive with the **highest revision number**.
-  * You can find the latest available resources **[here](http://code.google.com/p/mtasa-resources/downloads/list)**.
+  * You can find the latest available resources **[here](http://mirror.mtasa.com/mtasa/resources/)**.
   * The contents of the archive should be placed inside your **MTA San Andreas\server\mods\deathmatch\resources** directory. You will need to create a resources directory if you do not already have one.
 
 _Resources should also be updated fairly frequently.  They are built at 2300GMT, depending on changes that are made during that day.  You should always ensure you always have the latest resourecs package._
