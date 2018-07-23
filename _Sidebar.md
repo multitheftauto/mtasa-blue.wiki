@@ -1,1 +1,1 @@
-test
+[BitStream](/multitheftauto/mtasa-blue/wiki/BitStream) - info about NetBitStreamInterface
