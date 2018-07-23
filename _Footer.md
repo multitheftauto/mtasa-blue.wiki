@@ -1,1 +1,1 @@
-[BitStream](/BitStream) - info about NetBitStreamInterface
+[BitStream](/multitheftauto/mtasa-blue/wiki/BitStream) - info about NetBitStreamInterface
