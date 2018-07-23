@@ -8,7 +8,7 @@ To achieve this the server and client will negotiate a BitStream version that th
 
 After incrementing the bitstream version in `version.h`, it needs to be wrapped in something like this (for both the server and the client):
 
-```
+```cpp
 if (bitStream.Version() > 0xBEAF)
 {
    // Do your stuff
