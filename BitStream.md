@@ -6,7 +6,7 @@ To achieve this the server and client will negotiate a BitStream version that th
 
 ## Adding support for backwards compatible features
 
-After incrementing the bitstream version in `version.h`, it needs to be wrapped in something like this (for both the server and the client):
+After incrementing the bitstream version in `version.h`, your BitStream additions need to be wrapped in something like this (for both the server and the client):
 
 ```cpp
 if (bitStream.Version() > 0xBEAF)
