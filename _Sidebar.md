@@ -1,1 +1,2 @@
 - [BitStream](/multitheftauto/mtasa-blue/wiki/BitStream) - info about NetBitStreamInterface
+- [CAccountPassword](/multitheftauto/mtasa-blue/wiki/CAccountPassword)
