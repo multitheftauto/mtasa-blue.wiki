@@ -1,6 +1,6 @@
 **Project Management**  
-- [[Git cheat sheet]]
+[[Git cheat sheet]]  
 
 **Class Documentation**  
-- [[BitStream]] (NetBitStreamInterface)
-- [[CAccountPassword]]
+[[BitStream]]  
+[[CAccountPassword]]  
