@@ -22,6 +22,15 @@ Sometimes you just want to discard all your local changes and reset to the lates
 bc. git fetch origin merge
 git reset --hard FETCH_HEAD
 
+h3. Resetting your local `master` to the latest on GitHub
+
+This assumes you have the multitheftauto/mtasa-blue repo named as the `upstream` remote.
+
+bc. git fetch upstream # to update your copy of upstream
+git checkout master # to make sure you're on master
+git reset upstream/master --hard # to reset your current branch (master) to upstream/master
+git push # --force might be needed if you wrote to master. it deletes commits, and so is dangerous.
+
 h3. Picking out individual commits from another branch
 
 More information here: "git ready - pick out individual commits":http://www.gitready.com/intermediate/2009/03/04/pick-out-individual-commits.html
