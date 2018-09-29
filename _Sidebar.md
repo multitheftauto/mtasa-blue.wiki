@@ -2,5 +2,5 @@
 [[Git cheat sheet]]  
 
 **Class Documentation**  
-[[BitStream]] - info about NetBitStreamInterface  
+[[BitStream]] (NetBitStreamInterface)
 [[CAccountPassword]]  
