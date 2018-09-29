@@ -22,7 +22,7 @@ Sometimes you just want to discard all your local changes and reset to the lates
 bc. git fetch origin merge
 git reset --hard FETCH_HEAD
 
-h3. Resetting your local `master` to the latest on GitHub
+h3. Resetting your local master branch to the latest on GitHub
 
 This assumes you have the multitheftauto/mtasa-blue repo named as the `upstream` remote.
 
