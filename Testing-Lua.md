@@ -1,6 +1,6 @@
 This page contains scripts that test certain aspects of the Lua API.
 
-## `getExampleFunction()`
+## shared function: `getExampleFunction()`
 
 ```lua
 -- some code that tests getExampleFunction
@@ -8,7 +8,7 @@ This page contains scripts that test certain aspects of the Lua API.
 
 _Written by someName_
 
-## `getAnotherExampleFunction()`
+## server event: `onAccountDataChange`
 
 ```lua
 -- some code that tests getAnotherExampleFunction
