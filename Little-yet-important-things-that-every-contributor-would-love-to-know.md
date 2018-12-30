@@ -1,6 +1,7 @@
 Let's document things. Even tiny ones. Don't ask, don't think too much about formatting. Just put any important knowledge about the project here in any readable form.
 
-# Project modules responsibility - memory access
+# Project modules' responsibilities
+## Raw memory access
 
 ```
 botder Today at 5:51 PM
