@@ -8,5 +8,5 @@
 **Scripting**  
 [[Testing Lua]]
 
-**Future planning**
+**Future planning**  
 [[Windows XP related holdbacks and issues]]
