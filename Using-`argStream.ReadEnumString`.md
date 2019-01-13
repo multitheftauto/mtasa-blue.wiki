@@ -16,7 +16,7 @@ in header file related to application, example `mtasa-blue\Client\mods\deathmatc
 2. In file `mtasa-blue\Client\mods\deathmatch\logic\lua\CLuaFunctionParseHelpers.h` below others `DECLARE_ENUM` you add your declaration of enum:
 `DECLARE_ENUM(eNumbers)`
 
-3. In same file, below others `GetClassTypeName` you have to add following lines defined what name is displayed if error occur.
+3. In same file, below others `GetClassTypeName` you have to add following lines defined what name is displayed if error occurs.
 ```cpp
 inline SString GetClassTypeName(eNumbers*)
 {
