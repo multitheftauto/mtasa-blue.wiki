@@ -5,6 +5,7 @@ This page is incomplete. Feel free to amend.
 - Missing DX11 support
 - Having to manage an extraneous branch for ~0.8% of total users
 - Some code hacks are still deployed for XP users
+- [XP is dropped entirely with the VS 2019 toolset](https://docs.microsoft.com/en-us/cpp/porting/features-deprecated-in-visual-studio)
 
 ## Holdbacks
 - Unable to do more reliable audio related code due to lack of [Core Audio APIs](https://docs.microsoft.com/en-us/windows/desktop/coreaudio/core-audio-apis-in-windows-vista) on XP
