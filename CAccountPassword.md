@@ -31,3 +31,5 @@ When `m_strType == 0`, the legacy md5 mode is NOT used and the plaintext passwor
 ```lua
 m_strSha256 = sha256(m_strSalt + strPlaintextPassword)
 ```
+---
+Authors: _qaisjp_
