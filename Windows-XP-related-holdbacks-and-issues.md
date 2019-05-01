@@ -11,7 +11,7 @@ This page is incomplete. Feel free to amend.
 
 
 ## Did you know?
-- Steam dropped XP and Vista support on January 1, 2019 (https://support.steampowered.com/kb_article.php?ref=1558-AFCM-4577)
-- Mozilla dropped XP and Vista support (https://support.mozilla.org/en-US/kb/end-support-windows-xp-and-vista)
-- Google Chrome dropped XP and Vista support in April 2016 (https://chrome.googleblog.com/2015/11/updates-to-chrome-platform-support.html)
-- Microsoft dropped XP support on April 8, 2014 (https://www.microsoft.com/en-us/windowsforbusiness/end-of-xp-support)
+- [Steam dropped XP and Vista support on January 1, 2019](https://support.steampowered.com/kb_article.php?ref=1558-AFCM-4577)
+- [Mozilla dropped XP and Vista support](https://support.mozilla.org/en-US/kb/end-support-windows-xp-and-vista)
+- [Google Chrome dropped XP and Vista support in April 2016](https://chrome.googleblog.com/2015/11/updates-to-chrome-platform-support.html)
+- [Microsoft dropped XP support on April 8, 2014](https://www.microsoft.com/en-us/windowsforbusiness/end-of-xp-support)
