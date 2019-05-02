@@ -1,4 +1,3 @@
-# CEF Versions
 This page lists the CEF versions that are used in our builds.
 
 | Starting from build | CEF Version          | Chromium Version | Date (DD.MM.YYYY) |
