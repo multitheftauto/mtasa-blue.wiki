@@ -9,5 +9,5 @@
 [[Testing Lua]]
 
 **Future Planning**  
-[[Windows XP related holdbacks and issues]]
+[[Windows XP related holdbacks and issues]]  
 [[CEF Versions]]
