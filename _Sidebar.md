@@ -1,12 +1,13 @@
 **Project Management**  
 [[Git cheat sheet]]  
 
-**Class Documentation**  
+**Documentation**  
 [[BitStream]]  
 [[CAccountPassword]]  
 
-**Scripting**  
-[[Testing Lua]]
+**General**  
+[[Testing Lua]]  
+[[Dependencies]]
 
 **Future Planning**  
 [[CEF Versions]]  
