@@ -12,3 +12,4 @@
 **Future Planning**  
 [[CEF Versions]]  
 [[Windows XP Support]]  
+[[Things for 1.6]]  
