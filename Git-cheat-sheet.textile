@@ -13,7 +13,17 @@ h3. Pulling the latest changes from multitheftauto/mtasa-blue
 
 If you want to stay up-to-date with the latest development you will want to pull in the latest changes from our multitheftauto/multitheftauto repository into your local repository.
 
-bc. git pull git://github.com/multitheftauto/mtasa-blue.git merge
+bc. git pull https://github.com/multitheftauto/mtasa-blue master
+
+An easier way to do this is by creating a remote @upstream@ and then pulling from that.
+
+bc. git remote add upstream https://github.com/multitheftauto/mtasa-blue
+git pull upstream master
+
+We recommend you to enable "pull rebasing" so that you don't make unnecessary merge commits.
+
+bc. git config --global pull.rebase true # Do this once to apply it to your user account on your computer
+git config pull.rebase true # Or do this once, per repo
 
 h3. Resetting your local branch to the latest on GitHub
 
