@@ -1,4 +1,4 @@
-These are _just notes_ for anyone who would want to implement this.
+These are _just very brief notes_ for anyone who would want to implement this.
 
 **Windows**
 
