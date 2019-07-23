@@ -1,0 +1,1 @@
+https://crowdin.com/ - free open source license !
