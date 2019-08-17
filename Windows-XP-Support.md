@@ -1,6 +1,6 @@
 This page is incomplete. Feel free to amend.
 
-**Windows XP and Vista support will be dropped on MTA in July 2019 ([dccd2af](https://github.com/multitheftauto/mtasa-blue/commit/dccd2afb23eab32ff7b1f58db3679915d38cce19)).**
+**Windows XP and Vista support was dropped on MTA in July 2019 ([dccd2af](https://github.com/multitheftauto/mtasa-blue/commit/dccd2afb23eab32ff7b1f58db3679915d38cce19)).**
 
 ## Issues
 - Missing secure CEF support
