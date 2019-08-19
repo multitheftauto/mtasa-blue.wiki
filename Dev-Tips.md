@@ -36,5 +36,12 @@ pop eax  // restore eax value
 Now you can check from where gta function was called.
 
 
+## General
+
+### Add new element example
+
+https://github.com/CrosRoad95/mtasa-blue/commit/9e69b4e64042c9704c0f1a7104f5127a10518103
+
+
 -----
 _Authors: Paweł K, Saml1er, CrosRoad95_
