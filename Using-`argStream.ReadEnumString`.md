@@ -63,3 +63,6 @@ convertStringToNumber( "two" ) -- return: 2
 convertStringToNumber("three") -- return: 3
 convertStringToNumber( "four" ) -- return false and throw error with information that first argument should be `number`.
 ```
+
+----
+_Authors: CrosRoad95, Shaviq_
