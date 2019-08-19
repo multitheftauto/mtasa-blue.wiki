@@ -1,7 +1,7 @@
 Let's document things. Even tiny ones. Don't ask, don't think too much about formatting. Just put any important knowledge about the project here in any readable form.
 
-# Project modules' responsibilities
-## Raw memory access
+## Project Modules
+### Raw memory access
 
 ```
 botder Today at 5:51 PM
@@ -21,3 +21,16 @@ if you make code for deathmath.dll you are not forced to understand how the game
 Cazomino05 Today at 6:02 PM
 multiplayer sa is hooks and memory modifications e.g. disabling code paths or any other memory overwrites you can think of
 ```
+
+## Assembler
+
+### Getting return address (credits: Saml1er)
+
+Declare `DWORD dwReturnAddress = 0;` outside function, then in `_asm` block add this code
+```
+push eax // save eax
+mov eax, [esp + 4] // get return address
+mov dwReturnAddress, eax
+pop eax  // restore eax value
+```
+Now you can check from where gta function was called.
