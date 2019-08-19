@@ -35,4 +35,7 @@ Ask on [Multi Theft Auto Forum](https://forum.mtasa.com) for help
 
 1. Download and run [MTADiag](https://mirror.mtasa.com/mtasa/utils/MTADiag.exe)
 2. Follow the instructions given by the application.
-3. Once the scan is complete, the copied link will take you to the PasteBin page, which contains the results.
+3. Once the scan is complete, the copied link will take you to the Pastebin page, which contains the results.
+
+------
+_Authors: Jakub Cegielski_
