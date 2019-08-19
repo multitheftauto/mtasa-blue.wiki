@@ -16,4 +16,5 @@ Work in progress. Feel free to amend.
     - https://bitbucket.org/chromiumembedded/cef/pull-requests/158/support-external-textures-in-osr-mode/activity
 - https://github.com/multitheftauto/mtasa-blue/tree/CoreVoice and https://github.com/multitheftauto/mtasa-blue/pull/895 (@myonlake)
 
+----------
 _Authors: patrikjuvonen_
