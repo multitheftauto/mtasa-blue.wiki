@@ -1,0 +1,68 @@
+## Pre-release
+
+### Code
+
+- Ensure GitHub milestone is emptied, moving over to backlog accordingly
+- Revert volatile features/changes
+- Make sure all new functions are added to `CResourceChecker.Data.h`
+
+### News post, changelog and documentation
+
+- Draft up news article, share on forum
+- Go through log (`git log 1.5.5...master`, where `1.5.5` is the most recently released) and, on the changelog:
+    - Note down nice new features
+    - Note down nice bugfixes
+    - Note down any community contributor (commit authors)
+- Go through list of features and do a once over for functionality tests
+- Ensure all new functions or changes have been documented on wiki.mtasa.com
+- Add highlights to the news post
+- Update your forum draft, asking for final feedback
+- **Await approval** of news post
+
+Don't forget to include:
+
+- Resource contributors
+- If you encounter an already documented new feature, note down the page authors
+
+
+### MTA Client News
+
+This section is incomplete.
+
+- Create MTA client news (see `C:\ProgramData\MTA San Andreas All\1.5\news`)
+- Test to make sure it looks OK
+- Upload it to MTA server in rar format
+
+## Release
+
+### Code
+
+- Make sure your local copies of branches `master` and `release/xp-vista` are up to date
+- Bump version in code (e.g. https://github.com/multitheftauto/mtasa-blue/commit/0017cec99b0c90ac1ee37d47f14798b010c5928a)
+- Merge `master` into `xp-vista` (`git merge master`)
+- Tag `xp-vista` using `git tag 1.5.6-xp-vista release/xp-vista` followed by `git push origin 1.5.6-xp-vista` (this must go first so that it is not on top of the list)
+- Tag mainline using `git tag 1.5.6 master` and push using `git push origin 1.5.6`
+
+### Operations
+
+- Wait for build server, or trigger it yourself.
+- Bump on nightly update server.
+- Create release on GitHub, with binary upload as well as a link to the news post. A summary is good as well.
+- Bump wiki: https://wiki.multitheftauto.com/index.php?title=Template:Current_Version&action=edit
+- Continue to Social Media
+
+### Social Media
+- Publish forum news post
+- Announce on Discord
+- Post on Facebook (this might be linked to twitter)
+- Post on Twitter (this might be linked to facebook)
+- Post on ModDB
+- Post on Steam
+
+## Post-release
+
+- Go to your kitchen and get a nice glass of water, because keeping hydrated is important.
+- Pat yourself and the rest of the team on the back.
+- Keep an eye out for complaints to make sure you haven't made a mistake and pushed something catastrophic.
+- Don’t feel bad about bugs you introduced as all software has flaws. It happens.
+- Work towards the next release!
