@@ -1,5 +1,6 @@
 **Project Management**  
 [[Git cheat sheet]]  
+[[Release Checklist]]  
 
 **Documentation**  
 [[BitStream]]  
