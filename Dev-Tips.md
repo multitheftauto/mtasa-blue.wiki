@@ -35,4 +35,6 @@ pop eax  // restore eax value
 ```
 Now you can check from where gta function was called.
 
+
+-----
 _Authors: Paweł K, Saml1er, CrosRoad95_
