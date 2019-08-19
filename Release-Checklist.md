@@ -66,3 +66,6 @@ This section is incomplete.
 - Keep an eye out for complaints to make sure you haven't made a mistake and pushed something catastrophic.
 - Don’t feel bad about bugs you introduced as all software has flaws. It happens.
 - Work towards the next release!
+
+-------
+_Authors: qaisjp_
