@@ -3,9 +3,9 @@
 [[Release Checklist]]  
 
 **Documentation**  
+[[Dev Tips]]  
 [[BitStream]]  
 [[CAccountPassword]]  
-[[Dev Tips]] 
 
 **General**  
 [[Testing Lua]]  
