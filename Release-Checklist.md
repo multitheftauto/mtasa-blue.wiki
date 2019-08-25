@@ -24,13 +24,13 @@ Don't forget to include:
 - Resource contributors
 - If you encounter an already documented new feature, note down the page authors
 
-
 ### MTA Client News
 
 This section is incomplete.
 
 - Create MTA client news (see `C:\ProgramData\MTA San Andreas All\1.5\news`)
 - Test to make sure it looks OK
+- Use `reloadnews` command to help with development.
 - Upload it to MTA server in rar format
 
 ## Release
@@ -53,6 +53,7 @@ This section is incomplete.
 
 ### Social Media
 - Publish forum news post
+- Update nginx rules for `mtasa.com/news`
 - Announce on Discord
 - Post on Facebook (this might be linked to twitter)
 - Post on Twitter (this might be linked to facebook)
