@@ -53,7 +53,6 @@ This section is incomplete.
 
 ### Social Media
 - Publish forum news post
-- Update nginx rules for `mtasa.com/news`
 - Announce on Discord
 - Post on Facebook (this might be linked to twitter)
 - Post on Twitter (this might be linked to facebook)
