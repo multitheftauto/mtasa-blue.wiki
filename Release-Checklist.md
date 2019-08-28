@@ -48,16 +48,16 @@ This section is incomplete.
 - Wait for build server, or trigger it yourself.
 - Bump on nightly update server.
 - Create release on GitHub, with binary upload as well as a link to the news post. A summary is good as well.
-- Bump wiki: https://wiki.multitheftauto.com/index.php?title=Template:Current_Version&action=edit
+- [Bump wiki version](https://wiki.multitheftauto.com/index.php?title=Template:Current_Version&action=edit)
 - Continue to Social Media
 
 ### Social Media
 - Publish forum news post
 - Announce on Discord
-- Post on Facebook (this might be linked to twitter)
-- Post on Twitter (this might be linked to facebook)
-- Post on ModDB
-- Post on Steam
+- Post on [Facebook](https://www.facebook.com/multitheftauto/) (this might be linked to twitter)
+- Post on [Twitter](https://twitter.com/mtaqa) (this might be linked to facebook)
+- Post on [ModDB](https://www.moddb.com/mods/multi-theft-auto-san-andreas)
+- Post on [Steam](https://steamcommunity.com/groups/mta)
 
 ## Post-release
 
