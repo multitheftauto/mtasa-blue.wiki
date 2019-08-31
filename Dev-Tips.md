@@ -45,6 +45,9 @@ Remember to add new interface methods at the end of that class, not in the middl
 
 https://github.com/CrosRoad95/mtasa-blue/commit/9e69b4e64042c9704c0f1a7104f5127a10518103
 
+### How to find implementation of any function
+
+Look for function but name put in brackets example `"isElement"`, if you click find all, you got client and server side then you just click on function and right click go to definition and here's your function.
 
 -----
 _Authors: Paweł K, Saml1er, CrosRoad95_
