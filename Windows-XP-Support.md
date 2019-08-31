@@ -18,7 +18,7 @@ This page is incomplete. Feel free to amend.
 - [Mozilla dropped Firefox support for Windows XP and Vista in June 2018](https://blog.mozilla.org/futurereleases/2017/10/04/firefox-support-for-windows-xp-and-vista/)
 - [Google Chrome dropped XP and Vista support in April 2016](https://chrome.googleblog.com/2015/11/updates-to-chrome-platform-support.html)
 - [Microsoft dropped XP support on April 8, 2014](https://www.microsoft.com/en-us/windowsforbusiness/end-of-xp-support)
-- **Windows XP and Vista support will be dropped on MTA in July 2019 ([dccd2af](https://github.com/multitheftauto/mtasa-blue/commit/dccd2afb23eab32ff7b1f58db3679915d38cce19))**
+- **Windows XP and Vista support was dropped on MTA in July 2019 ([dccd2af](https://github.com/multitheftauto/mtasa-blue/commit/dccd2afb23eab32ff7b1f58db3679915d38cce19))**
 
 ---
 Authors: _patrikjuvonen_, _qaisjp_
