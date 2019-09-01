@@ -55,8 +55,13 @@ This section is incomplete.
 - [Bump wiki version](https://wiki.multitheftauto.com/index.php?title=Template:Current_Version&action=edit)
 
 ### Social Media
-- Publish forum news post (you can do this before or after distribution has begun)
-- Announce on Discord
+
+**Somewhere around distribution time**
+
+Publish forum news post! (It's okay if you are off by a little.)
+
+**After distribution has begun**
+- Announce on Discord (use @everyone and also publish to other guilds)
 - Post on [Facebook](https://www.facebook.com/multitheftauto/) (this might be linked to twitter)
 - Post on [Twitter](https://twitter.com/mtaqa) (this might be linked to facebook)
 - Post on [ModDB](https://www.moddb.com/mods/multi-theft-auto-san-andreas)
