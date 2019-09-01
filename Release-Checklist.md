@@ -41,7 +41,7 @@ This section is incomplete.
 - Bump version in code (e.g. https://github.com/multitheftauto/mtasa-blue/commit/0017cec99b0c90ac1ee37d47f14798b010c5928a)
 - Merge `master` into `xp-vista` (`git merge master`)
 
-**After release downloadable from homepage**
+**Once distribution has begun**
 
 - Tag `xp-vista` using `git tag 1.5.8-xp-vista release/xp-vista` followed by `git push origin 1.5.8-xp-vista` (this must go first so that it is not on top of the list)
 - Tag mainline using `git tag 1.5.8 master` and push using `git push origin 1.5.8`
@@ -50,12 +50,12 @@ This section is incomplete.
 
 - Wait for build server, or trigger it yourself.
 - Bump on nightly update server.
-- Once the update has released to the homepage, push tags to the repo
+- Once the update has begun distribution, push tags to the repo
 - Create release on GitHub, with binary upload as well as a link to the news post. A summary is good as well.
 - [Bump wiki version](https://wiki.multitheftauto.com/index.php?title=Template:Current_Version&action=edit)
 
 ### Social Media
-- Publish forum news post (you can do this before or after the update has been released)
+- Publish forum news post (you can do this before or after distribution has begun)
 - Announce on Discord
 - Post on [Facebook](https://www.facebook.com/multitheftauto/) (this might be linked to twitter)
 - Post on [Twitter](https://twitter.com/mtaqa) (this might be linked to facebook)
