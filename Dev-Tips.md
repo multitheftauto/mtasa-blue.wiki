@@ -49,5 +49,10 @@ https://github.com/CrosRoad95/mtasa-blue/commit/9e69b4e64042c9704c0f1a7104f5127a
 
 Look for function but name put in brackets example `"isElement"`, if you click find all, you got client and server side then you just click on function and right click go to definition and here's your function.
 
+
+### How do you set, clear, and toggle a single bit? Useful for flags fields.
+
+https://stackoverflow.com/questions/47981/how-do-you-set-clear-and-toggle-a-single-bit
+
 -----
 _Authors: Paweł K, Saml1er, CrosRoad95_
