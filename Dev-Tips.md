@@ -56,5 +56,8 @@ Look for function but name put in brackets example `"isElement"`, if you click f
 
 https://stackoverflow.com/questions/47981/how-do-you-set-clear-and-toggle-a-single-bit
 
+### Other:
+1. If function accept any number of arguments, and one of them is wrong - function should completly.
+
 -----
 _Authors: Paweł K, Saml1er, CrosRoad95_
