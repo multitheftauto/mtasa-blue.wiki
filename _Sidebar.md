@@ -3,6 +3,7 @@
 [[Release Checklist]]  
 
 **Documentation**  
+[[Style Guide]]  
 [[Dev Tips]]  
 [[BitStream]]  
 [[CAccountPassword]]  
@@ -11,9 +12,6 @@
 [[Testing Lua]]  
 [[Dependencies]]  
 [[MTADiag|MTADiag---Console-Application]]  
-
-**Guides**  
-[[Style Guide]]  
 
 **Future Planning**  
 [[CEF Versions]]  
