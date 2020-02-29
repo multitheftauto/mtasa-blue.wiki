@@ -10,7 +10,10 @@
 **General**  
 [[Testing Lua]]  
 [[Dependencies]]  
-[[MTADiag|MTADiag---Console-Application]] 
+[[MTADiag|MTADiag---Console-Application]]  
+
+**Guides**  
+[[Style Guide]]  
 
 **Future Planning**  
 [[CEF Versions]]  
