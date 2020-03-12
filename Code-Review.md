@@ -19,7 +19,7 @@ One important thing that lots of guidelines forget to mention is the *context* o
 ## Everyone
 
 * There is no perfect code: good enough is usually good enough. That being said, try to keep the number of WTFs per minute to a minimum.
-![](https://i2.wp.com/commadot.com/wp-content/uploads/2009/02/wtf.png?w=550)
+    ![WTFs per minute](https://i.imgur.com/pFQNzHq.png)
 * Accept that many programming decisions are opinions.  Discuss tradeoffs, which you prefer, and reach a resolution quickly.
 * Ask for clarification. ("I didn't understand. Can you clarify?")
 * Offer clarification, explain the decisions you made to reach a solution in question.
