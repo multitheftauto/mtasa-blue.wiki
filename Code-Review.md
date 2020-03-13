@@ -6,29 +6,33 @@ It's been often said that programming is part art, part science - that because l
 
 ### The most important thing
 
-**The code has to work.** Unless you open a PR as a work in progress, the code should be built and tested on a device or emulator. 
+**The code has to work.** Unless you open a PR as a work in progress, the code should be built and tested.
 
-If you have touched the gradle build files and changed build setup, it's useful to test the whole build from scratch (clean build) and all of the types and flavours. If you have touched payments (logic or UI), you should test that it still works correctly, both in test and production builds. If you updated external libraries, test the pertaining features (e.g. if you updated the Facebook library, test that FB login, logout, sharing and inviting friends features work as expected). If you changed the build version, make a build and test that the version is correct.
+If you have changed build setup, it's useful to test the whole build from scratch (clean build). If you updated external libraries, test the pertaining features (e.g. if you updated the JSON library, test that all the Lua JSON functions work as expected). If you changed the BitStream version, test that your client/server still works with older servers/clients.
 
-Having people review your code is one thing, but you should not expect them to also *test* the code for you. 
+Having people review your code is one thing, but you should not expect them to also *throughly test* the code for you. 
 
 ### Context
 
-One important thing that lots of guidelines forget to mention is the *context* of the pull request: sometimes it's a big refactor, sometimes it a new feature, sometimes it's a bug fix. Some of those might be more urgent than the others, and sometimes you might be under pressure to ship as soon as possible so the code might not be perfect or there won't be any tests or code might not be extendable. **That's ok.** 
+One important thing that lots of guidelines forget to mention is the *context* of the pull request: sometimes it's a big refactor, sometimes it a new feature, sometimes it's a bug fix. Some of those might be more urgent than the others, and sometimes the code might not be perfect or extendable. **That's ok.** 
 
 ## Everyone
 
 * There is no perfect code: good enough is usually good enough. That being said, try to keep the number of WTFs per minute to a minimum.
     ![WTFs per minute](https://i.imgur.com/pFQNzHq.png)
 * Accept that many programming decisions are opinions.  Discuss tradeoffs, which you prefer, and reach a resolution quickly.
-* Ask for clarification. ("I didn't understand. Can you clarify?")
-* Offer clarification, explain the decisions you made to reach a solution in question.
-* Avoid using terms that could be seen as referring to personal traits. ("dumb", "stupid"). Assume everyone is intelligent and well-meaning.
+* Ask good questions; don't make demands ("What do you think about naming this :user_id?").
+* Good questions avoid judgment and avoid assumptions about the author's perspective.
+* Ask for clarification ("I didn't understand. Can you clarify?").
+* Avoid selective ownership of code. ("mine", "not mine", "yours")
+* Avoid using terms that could be seen as referring to personal traits ("dumb", "stupid"). Assume everyone is intelligent and well-meaning.
+* Be explicit. Remember people don't always understand your intentions online.
 * Be humble. ("I'm not sure - let's look it up.")
-* Don't use hyperbole. ("always", "never", "endlessly", "nothing") Don't use sarcasm.
-* Remember that you're both on the same side - the goal is to make the code better. Understand that sometimes your ideas will be overruled. Even if you do turn out to be right, don't take revenge or say, "I told you so".
-* Talk synchronously (e.g. chat, screensharing, in person) if there are too many "I didn't understand" or "Alternative solution:" comments. Pull requests should not be the place for long discussions, architectural or otherwise.
-* Put notes on what's missing or could be improved in the PR description or comments. You can also make a Trello card with discussions points and possible problems or things to do and discuss it offline.
+* Don't use hyperbole ("always", "never", "endlessly", "nothing"). Don't use sarcasm.
+* Keep it real. If emoji, animated gifs, or humor aren't you, don't force them. If they are, use them with aplomb.
+* Talk synchronously (e.g. chat, screensharing) if there are too many "I didn't understand" or "Alternative solution:" comments. Post a follow-up comment summarizing the discussion.
+
+When it boils down to it, remember that you're both on the same side—the goal is to make the code better.
 
 ## As a code submitter
 
@@ -37,6 +41,9 @@ One important thing that lots of guidelines forget to mention is the *context* o
 * Having a PR description is useful. Additionally, you can also link to the card on Trello.
 * Ideally, the PR should be finished when submitted. If the PR is work in progress, add (WIP) or [WIP] to the title. 
 * You should have tests that at least cover the logic, and ideally also cover the input/output parameters and methods. (depends on context)
+* Make a checklist on what's missing or could be improved in the PR description or comments.
+
+[More](https://github.com/thoughtbot/guides/tree/master/code-review#having-your-code-reviewed).
 
 ## As a reviewer
 
@@ -56,15 +63,3 @@ One important thing that lots of guidelines forget to mention is the *context* o
 * Be aware of how hard it is to convey emotion online and how easy it is to misinterpret feedback. If a review seems aggressive or angry or otherwise personal, consider if it is intended to be read that way and ask the person for clarification of intent, in person if possible.
 * Link to any follow up commits or Pull Requests. (“Good call! Done in 1682851”)
 * Wait to merge the branch until Continuous Integration tells you the test suite is green in the branch. Merge once you feel confident in the code and its impact on the project.
-
-## Technical checklists
-
-* [Code review Checklist 1](https://blog.fogcreek.com/increase-defect-detection-with-our-code-review-checklist-example/)
-* [Code review Checklist 2](https://www.codeproject.com/Articles/524235/Codeplusreviewplusguidelines)
-
-### REFERENCES
-* [https://github.com/thoughtbot/guides/tree/master/code-review](https://github.com/thoughtbot/guides/tree/master/code-review)
-* [https://github.com/blog/1943-how-to-write-the-perfect-pull-request](https://github.com/blog/1943-how-to-write-the-perfect-pull-request)
-* [https://blog.codinghorror.com/the-ten-commandments-of-egoless-programming/](https://blog.codinghorror.com/the-ten-commandments-of-egoless-programming/)
-* [https://hackernoon.com/tagged/code-review](https://hackernoon.com/tagged/code-review)
-* [The Art of Pull Requests](https://hackernoon.com/the-art-of-pull-requests-6f0f099850f9)
