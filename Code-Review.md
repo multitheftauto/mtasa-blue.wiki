@@ -60,7 +60,6 @@ When it boils down to it, remember that you're both on the same side—the goal 
 * Having a PR description is useful.
 * If the PR is work in progress, use GitHub's draft pull request feature.
 * Make a checklist on what's missing or could be improved in the PR description or as comments.
-
 * Be grateful for the reviewer's suggestions. ("Good call. I'll make that change.")
 * A common axiom is "Don't take it personally. The review is of the code, not you." — this means you should be aware of how hard it is to convey emotion online and how easy it is to misinterpret feedback. If a review seems aggressive or angry or otherwise personal, consider if it is intended to be read that way and ask the person for clarification of intent, in person if possible.
 * Keeping the previous point in mind: assume the best intention from the reviewer's comments.
