@@ -1,4 +1,4 @@
-_These aren't necessarily "rules", this is just a guide on how to review code effectively._
+_These aren't necessarily "rules", it is just a guide on how to review code effectively._
 
 ----
 
