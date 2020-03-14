@@ -57,9 +57,7 @@ When it boils down to it, remember that you're both on the same side—the goal 
 
 In general:
 
-* PRs should be about one thing. If you do multiple things in one PR, it's hard to review. If you're fixing stuff as you go, you might want to make atomic commits and then cherry-pick those commits into separate branches, leaving the PR clean.
 * Try to keep the PRs small. There has been some research to indicate that beyond 400 LOC the ability to detect defects diminishes. (We're talking about LOC proper, vendor code and GUI layouts don't count.)
-* Having a PR description is useful.
 * If the PR is work in progress, use GitHub's draft pull request feature.
 * Make a checklist on what's missing or could be improved in the PR description or as comments.
 
