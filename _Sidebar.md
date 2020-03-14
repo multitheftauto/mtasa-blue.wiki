@@ -1,6 +1,7 @@
 **Project Management**  
 [[Git cheat sheet]]  
 [[Release Checklist]]  
+[[Code Review]]  
 
 **Documentation**  
 [[Style Guide]]  
