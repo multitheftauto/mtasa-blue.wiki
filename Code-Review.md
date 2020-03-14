@@ -55,17 +55,25 @@ When it boils down to it, remember that you're both on the same side—the goal 
 
 ## As a code submitter
 
+In general:
+
 * PRs should be about one thing. If you do multiple things in one PR, it's hard to review. If you're fixing stuff as you go, you might want to make atomic commits and then cherry-pick those commits into separate branches, leaving the PR clean.
 * Try to keep the PRs small. There has been some research to indicate that beyond 400 LOC the ability to detect defects diminishes. (We're talking about LOC proper, vendor code and GUI layouts don't count.)
 * Having a PR description is useful.
 * If the PR is work in progress, use GitHub's draft pull request feature.
 * Make a checklist on what's missing or could be improved in the PR description or as comments.
+
+Your code:
+
+* Explain why the code exists. ("It's like that because of these reasons. Would
+  it be more clear if I rename this class/file/method/variable?")
+* Extract some changes and refactorings into future issues or pull requests.
+
+Interacting with reviewers:
+
 * Be grateful for the reviewer's suggestions. ("Good call. I'll make that change.")
 * A common axiom is "Don't take it personally. The review is of the code, not you." — this means you should be aware of how hard it is to convey emotion online and how easy it is to misinterpret feedback. If a review seems aggressive or angry or otherwise personal, consider if it is intended to be read that way and ask the person for clarification of intent, in person if possible.
 * Keeping the previous point in mind: assume the best intention from the reviewer's comments.
-* Explain why the code exists. ("It's like that because of these reasons. Would
-  it be more clear if I rename this class/file/method/variable?")
-* Extract some changes and refactorings into future issues.
 * Seek to understand the reviewer's perspective.
 * Try to respond to every comment.
 * If you are waiting for a review or a response, it's not a problem to ping the #development channel.
@@ -74,22 +82,18 @@ If you have merge permissions:
 
 * Wait to merge the branch until continuous integration tells you that the build has passed.
 * Merge once you feel confident in the code and its impact on the project.
-* Final editorial control rests with the pull request author.
+* Final editorial control rests with you.
 
 ## As a reviewer
 
 Understand why the change is necessary (fixes a bug, improves the user
 experience, refactors the existing code). Then:
 
+* Seek to understand the author's perspective.
 * Communicate which ideas you feel strongly about and those you don't.
 * Identify ways to simplify the code while still solving the problem.
-* If discussions turn too philosophical or academic, move the discussion offline
-  to a regular Friday afternoon technique discussion. In the meantime, let the
-  author make the final decision on alternative implementations.
 * Offer alternative implementations, but assume the author already considered
   them. ("What do you think about using a custom validator here?")
-* Seek to understand the author's perspective.
-* Sign off on the pull request with a :thumbsup: or "Ready to merge" comment.
 * Remember that you are here to provide feedback, not to be a gatekeeper.
 * Ask, don’t tell. (“What do you think about trying…?” rather than “Don’t do…”)
 * Offer ways to simplify or improve code.
@@ -98,10 +102,16 @@ experience, refactors the existing code). Then:
 * Offer alternative implementations, but assume the author already considered them. ("What do you think about using a custom validator here?")
 * If discussions turn too theoretical or touch big architectural questions, move the discussion offline. In the meantime, let the author make the final decision on alternative implementations.
 * Don't keep the code hostage. Keep in mind the context and the most important thing - does it work?
+* Sign off on the pull request with a :thumbsup: or "Ready to merge" comment.
+
+If the pull request author has merge permissions prefer review approvals instead of merging the PR for them.
 
 ## Responding to feedback
 
 * Try to respond to every comment. Be grateful for the reviewer's suggestions. ("Good call. I'll make that change.")
 * Be aware of how hard it is to convey emotion online and how easy it is to misinterpret feedback. If a review seems aggressive or angry or otherwise personal, consider if it is intended to be read that way and ask the person for clarification of intent, in person if possible.
 * Link to any follow up commits or Pull Requests. (“Good call! Done in 1682851”)
-* Wait to merge the branch until Continuous Integration tells you the test suite is green in the branch. Merge once you feel confident in the code and its impact on the project.
+
+If you have merge permissions:
+
+* Wait to merge the branch until Continuous Integration tells you the build has passed. Merge once you feel confident in the code and its impact on the project.
