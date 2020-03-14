@@ -1,5 +1,7 @@
 This review guide is based on [work from thoughtbot inc](https://github.com/thoughtbot/guides/tree/master/code-review) and [work from @mrsasha](https://gist.github.com/mrsasha/8d511770ad9b282f3a5d0f5c8acdd10e).
 
+These are necessarily "rules", this is a guide on how to review code effectively.
+
 ----
 
 It's been often said that programming is part art, part science - that because
