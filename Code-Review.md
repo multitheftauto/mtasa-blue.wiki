@@ -18,7 +18,7 @@ If you have changed build setup, it's useful to test the whole build from
 scratch (clean build). If you updated external libraries, test the pertaining
 features (e.g. if you updated the JSON library, test that all the Lua JSON functions
 work as expected). If you changed the BitStream version, test that your client/server
-still works with older servers/clients.
+still works with older/newer servers/clients.
 
 Having people review your code is one thing, but you should not expect them to
 also *throughly test* the code for you. 
