@@ -1,6 +1,4 @@
-This review guide is based on [work from thoughtbot inc](https://github.com/thoughtbot/guides/tree/master/code-review) and [work from @mrsasha](https://gist.github.com/mrsasha/8d511770ad9b282f3a5d0f5c8acdd10e).
-
-These are necessarily "rules", this is a guide on how to review code effectively.
+_These aren't necessarily "rules", this is just a guide on how to review code effectively._
 
 ----
 
@@ -117,3 +115,7 @@ If the pull request author has merge permissions prefer review approvals instead
 If you have merge permissions:
 
 * Wait to merge the branch until Continuous Integration tells you the build has passed. Merge once you feel confident in the code and its impact on the project.
+
+----
+
+This review guide is based on [work from thoughtbot inc](https://github.com/thoughtbot/guides/tree/master/code-review) and [work from @mrsasha](https://gist.github.com/mrsasha/8d511770ad9b282f3a5d0f5c8acdd10e).
