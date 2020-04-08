@@ -1,5 +1,11 @@
 This page lists the CEF versions that are used in our builds.
 
+**How to update CEF**
+
+Run `./utils/premake5.exe install_cef upgrade` from the root of the repository.
+
+**List of versions**
+
 | Starting from build | CEF Version          | Chromium Version | Date (DD.MM.YYYY) |
 | ------------------- | -------------------- | ---------------- | ----------------- |
 | 1.5.7-20413         | 80.0.4+g74f7b0c      | 80.0.3987.122    | 28.02.2020        |
