@@ -38,8 +38,6 @@ Now you can check from where gta function was called.
 
 ## General
 
-### [[How to fix line endings if all hope is lost]]
-
 ### Modify CCoreInterface
 Remember to add new interface methods at the end of that class, not in the middle ~ Botder
 
