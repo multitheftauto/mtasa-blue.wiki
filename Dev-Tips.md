@@ -54,8 +54,9 @@ Look for function but name put in brackets example `"isElement"`, if you click f
 
 https://stackoverflow.com/questions/47981/how-do-you-set-clear-and-toggle-a-single-bit
 
-### Other:
+### Other stuff
 1. If function accept any number of arguments, and one of them is wrong - function should fail completely and none changes should be applied.
+2.  To extend the client timeout, put timeout.longtime in the same directory as netc.dll
 
 -----
 _Authors: Paweł K, Saml1er, CrosRoad95_
