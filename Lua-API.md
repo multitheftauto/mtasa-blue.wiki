@@ -84,6 +84,6 @@ It most cases you should _not_ delete functions. Here are some examples of when 
 
 **I really want to delete a function**
 
-TOOD: also instructions on where to look for things to delete
+TOOD: add instructions on where to look for things to delete
 
 Also, if the function _did not_ make it into a Point Release, follow the instructions [above](#how-to-rename-functions) on adding to the deprecation lists.
