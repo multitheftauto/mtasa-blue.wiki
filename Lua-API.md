@@ -70,7 +70,7 @@ We used to have a function `setVehicleTurnVelocity(vehicle, velX, velY, velZ)`. 
 
 ## How to delete functions
 
-You probably should not _remove_ functions. Here are some examples of when it's okay to actually delete functions:
+It most cases you should _not_ delete functions. Here are some examples of when it's okay to actually delete functions:
 
 1. The function was only introduced in a nightly, and did not make it into a Point Release.
    
