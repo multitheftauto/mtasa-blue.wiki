@@ -1,5 +1,12 @@
 The Hitchiker's Guide to MTA's Lua API
 
+## Table of Contents
+
+1. [How to add a new Lua definition](#how-to-add-a-new-lua-definition)
+2. [How to migrate to the "new" argument parser](#how-to-migrate-to-the-new-argument-parser)
+3. [How to rename functions](#how-to-rename-functions)
+4. [How to delete functions](#how-to-delete-functions)
+
 
 ## How to add a new Lua definition
 
