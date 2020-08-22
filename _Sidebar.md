@@ -5,6 +5,7 @@
 
 **Documentation**  
 [[Style Guide]]  
+[[Lua API]]  
 [[Dev Tips]]  
 [[BitStream]]  
 [[CAccountPassword]]  
