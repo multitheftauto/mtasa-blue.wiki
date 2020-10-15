@@ -10,7 +10,7 @@ Hi, please send your players these instructions:
 1. Open MTA.
 2. Click **Settings**.
 3. Click the **Advanced** tab.
-4. Click on **Debug setting** and select the **#0000 Lua trace** option.
+4. Click on **Debug setting** and select the **#0000 Lua trace** option. **This setting resets when MTA starts. If you restart MTA, you must repeat this step.**
 5. Join a server.
 6. When you have problems, click LCtrl and RCtrl at the same time. (Left Control key and Right Control key.)
 7. A crash screen should appear with a textbox. It should look like this: https://user-images.githubusercontent.com/923242/96177736-365a6600-0f26-11eb-9ebc-b37e60e88219.png
