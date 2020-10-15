@@ -9,6 +9,7 @@
 [[Dev Tips]]  
 [[BitStream]]  
 [[CAccountPassword]]  
+[[Debug Settings]]  
 
 **General**  
 [[Testing Lua]]  
