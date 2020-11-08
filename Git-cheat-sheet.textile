@@ -11,7 +11,7 @@ git pull origin untested
 
 h3. Pulling the latest changes from multitheftauto/mtasa-blue
 
-If you want to stay up-to-date with the latest development you will want to pull in the latest changes from our multitheftauto/mtasa-blue repository into your local repository.
+If you want to stay up-to-date with the latest development you will want to pull in the latest changes from our multitheftauto/mtasa-blue repository into your local repository. There are two ways to do this.
 
 First, create an @upstream@ remote:
 
