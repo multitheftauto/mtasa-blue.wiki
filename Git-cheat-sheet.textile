@@ -17,12 +17,18 @@ First, create an @upstream@ remote:
 
 bc. git remote add upstream https://github.com/multitheftauto/mtasa-blue # you only need to do this line once
 
-Then you can either reset your branch to master:
+Then you can either reset your local @master@ to the upstream master:
 
 bc. git fetch upstream master
+git checkout master
 git reset upstream/master --hard
+git push # --force might be needed if you wrote to master
 
-Or merge master into your branch:
+Note that @--force@ deletes commits, and so is dangerous. Only do it if you're sure you want to get rid of commits
+
+Take care with running the above commands, as it will get rid of any changes on your local @master@. 
+
+If you just want to merge master into your branch (so that it has the latest code, without deleting your own code):
 
 bc. git fetch upstream master
 git merge upstream/master
@@ -38,19 +44,6 @@ Sometimes you just want to discard all your local changes and reset to the lates
 
 bc. git fetch origin merge
 git reset --hard FETCH_HEAD
-
-h3. Resetting your local @master@ branch to the latest on GitHub
-
-This assumes you have the @multitheftauto/mtasa-blue@ repo named as the `upstream` remote.
-
-Take care with running these commands, as it will get rid of any changes on your local @master@.
-
-bc. git fetch upstream # to update your copy of upstream
-git checkout master # to make sure you're on master
-git reset upstream/master --hard # to reset your current branch (master) to upstream/master
-git push # --force might be needed if you wrote to master
-
-Note that @--force@ deletes commits, and so is dangerous. Only do it if you're sure you want to get rid of commits
 
 h3. Picking out individual commits from another branch
 
