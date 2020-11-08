@@ -19,16 +19,14 @@ bc. git remote add upstream https://github.com/multitheftauto/mtasa-blue # you o
 
 h4. Resetting your local @master@ to @upstream/master@
 
-Then you can either reset your local @master@ to the upstream master:
+This will **delete** any commits on your local @master@ branch, replacing it with the upstream master.
 
 bc. git checkout master
 git fetch upstream master
 git reset upstream/master --hard
 git push # --force might be needed if you wrote to master
 
-Note that @--force@ deletes commits, and so is dangerous. Only do it if you're sure you want to get rid of commits
-
-Take care with running the above commands, as it will get rid of any changes on your local @master@. 
+Note that @--force@ will push over (and delete) any commits you have pushed to the master branch on GitHub, and so is dangerous. Only do it if you're sure you want to get rid of commits
 
 h4. Update your local branch to have the changes from @upstream/master@
 
