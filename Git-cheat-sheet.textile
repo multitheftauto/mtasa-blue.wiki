@@ -21,8 +21,8 @@ h4. Resetting your local @master@ to @upstream/master@
 
 Then you can either reset your local @master@ to the upstream master:
 
-bc. git fetch upstream master
-git checkout master
+bc. git checkout master
+git fetch upstream master
 git reset upstream/master --hard
 git push # --force might be needed if you wrote to master
 
