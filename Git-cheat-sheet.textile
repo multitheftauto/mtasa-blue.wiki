@@ -17,6 +17,8 @@ First, create an @upstream@ remote:
 
 bc. git remote add upstream https://github.com/multitheftauto/mtasa-blue # you only need to do this line once
 
+h4. Resetting your local @master@ to @upstream/master@
+
 Then you can either reset your local @master@ to the upstream master:
 
 bc. git fetch upstream master
@@ -27,6 +29,8 @@ git push # --force might be needed if you wrote to master
 Note that @--force@ deletes commits, and so is dangerous. Only do it if you're sure you want to get rid of commits
 
 Take care with running the above commands, as it will get rid of any changes on your local @master@. 
+
+h4. Update your local branch to have the changes from @upstream/master@
 
 If you just want to merge master into your branch (so that it has the latest code, without deleting your own code):
 
