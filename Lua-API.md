@@ -18,7 +18,34 @@ When adding new Lua definitions, there are a few things you need to be aware of:
 
 ### The new way: `ArgumentParser`
 
-- TODO: provide instructions and [examples](https://github.com/multitheftauto/mtasa-blue/blob/master/Shared/mods/deathmatch/logic/luadefs/CLuaCryptDefs.cpp) for `ArgumentParser`
+The new parser is quite straight forward to use, it's much cleaner than the old one.
+
+To add a new function:
+1. Add a new function on the C++ side:
+    1. Go to the appropriate header, for example if you want to add a new function for elements go to `CLuaElementDefs.h`
+    2. Add the function definition. For example, if you want the function to take in an Element, a string and a bool and returns a bool: `static bool YourFunction(CElement* element, std::string string, bool bl)`. It is very important not to forget the `static` keyword.
+    3. Now, go the the source file (Right click -> Toggle header / Code file or Ctrl K, Ctrl O)
+    4. Here you will need to define the function:
+    ```cpp
+    bool CLuaElementDefs::YourFunction(CElement* element, std::string string, bool bl)
+    {
+        /* do something here */
+        return true; /* return some value */
+    }
+    ```
+    Note how theres no `static`, only in the header.
+    See [CLuaCryptDefs.cpp](https://github.com/multitheftauto/mtasa-blue/blob/master/Shared/mods/deathmatch/logic/luadefs/CLuaCryptDefs.cpp) for some good examples.
+2. Go to the `::LoadFunctions()` function in the given `LuaDefs` class
+    - You will have an array called `functions`
+    - There you can add your function like this: `{"yourFunctionsLuaName", ArgumentParser<YourFunction>}` - where:
+        - `yourFunctionsLuaName` is the name of the function in Lua
+        - `YourFunction` is the function to-be-called on the C++ side
+
+##### Errors - Quick troubleshoot
+- `error C2065: 'CLuaFunctionParser': undeclared identifier`: Go to the top of the file, and add `#include <lua/CLuaFunctionParser.h>`
+- Something weird like the function (in this case `YourFunction`) is inaccessible: Make sure you've added the `static` keydowrd in the header
+- `Undefined function`: Make sure you didn't forget to add the class prefix to the function in the source file. Eg, you wrote: `bool YourFunction` instead of `bool CLuaElementDefs::YourFunction`.
+- Anything else? Ask us over at the [development Discord](https://discord.gg/GNN6PRtTnu).
 
 ### The old way: `CScriptArgReader`
 
@@ -38,7 +65,10 @@ For example, [CLuaFunctionDefs::ExecuteCommandHandler](https://github.com/multit
 
 ## How to migrate to the "new" argument parser
 
-TODO: this section needs to be written. basically, make sure you use `ArgumentParserWarn`.
+Here you will need to use `ArgumentParserWarn` instead of `ArgumentParser`. 
+(The only difference is that the new parser will hard error on usage mistakes, while the other (`ArgumentParserWarn`) won't.).
+You need to specify an additional parameter, the return value in case the function threw an error. This value is usually `false`, but somne function's might return `nil` (with `lua_pushnil`), in which case you will need to specify `nullptr` (We use `nullptr` to represent `nil`).
+Okay, so, let the function you want to refactor be called `YourFunction`, this is how the `ArgumentParser` part should look like: `ArgumentParserWarn<<ReturnValueOnErrorHere> YourFunction>` where `ReturnValueOnErrorHere` is the value to-be-returned if the function fails.
 
 ## How to rename functions
 
