@@ -18,7 +18,19 @@ When adding new Lua definitions, there are a few things you need to be aware of:
 
 ### The new way: `ArgumentParser`
 
-The new parser is quite straight forward to use, it's much cleaner than the old one.
+The new parser is quite straight forward to use, it's much cleaner than the old one. <br>
+Note: There are 4 false-positive errors which you can ignore.
+<details>
+<summary>Full error text</summary>
+
+```
+template parameter "Ret" is not used in or cannot be deduced from the template argument list of class template "CLuaOverloadParser<Func, Func2>" 
+template parameter "Args" is not used in or cannot be deduced from the template argument list of class template "CLuaOverloadParser<Func, Func2>"
+template parameter "Ret" is not used in or cannot be deduced from the template argument list of class template "pad_func_with_func<Func, FuncB>" 
+template parameter "Args" is not used in or cannot be deduced from the template argument list of class template "pad_func_with_func<Func, FuncB>" 
+```
+
+</details>
 
 To add a new function:
 1. Add a new function on the C++ side:
@@ -36,8 +48,7 @@ To add a new function:
     Note how theres no `static`, only in the header.
     See [CLuaCryptDefs.cpp](https://github.com/multitheftauto/mtasa-blue/blob/master/Shared/mods/deathmatch/logic/luadefs/CLuaCryptDefs.cpp) for some good examples.
 2. Go to the `::LoadFunctions()` function in the given `LuaDefs` class
-    - You will have an array called `functions`
-    - There you can add your function like this: `{"yourFunctionsLuaName", ArgumentParser<YourFunction>}` - where:
+    - Add a new entry into the `functions` array like so: `{"yourFunctionsLuaName", ArgumentParser<YourFunction>}` - where:
         - `yourFunctionsLuaName` is the name of the function in Lua
         - `YourFunction` is the function to-be-called on the C++ side
 
