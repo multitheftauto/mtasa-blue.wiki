@@ -8,18 +8,20 @@ Also, consider moving this to its own document on the wiki? It seems too long.
 -->
 
 -   We use 4 spaces instead of tabs.
--   Hungarian notation for variable names.
+-   Hungarian notation for variable names. (Although, not enforced for new code)
 
     ```cpp
     float         fValue;               // Local variable
     unsigned char m_ucValue;            // Class member variable
-    char          ms_cValue;            // Class static variable
+    char          ms_cValue;            // Class static member variable
     bool          g_bCrashTwiceAnHour;  // Global variable
     char*         szUsername;           // Zero terminated string
     SString       strUsername;          // String
     CVector       vecPosition;          // 3D Vector
     ```
+    Sometimes `a` is used for arrays C-style arrays.
 
+    
 -   Lower camel case for variable names of types like custom structs and
     enums:
 
@@ -28,10 +30,11 @@ Also, consider moving this to its own document on the wiki? It seems too long.
     ESomeEnum     m_valueTwo;
     ```
 
--   Function names use UpperCamelCase:
+-   Functions and classes use UpperCamelCase:
 
     ```cpp
-    void UpperCamelCase()
+    void UpperCamelCase();
+    class Vector;
     ```
 
 -   Functions with no arguments are declared and defined with (), and
@@ -59,6 +62,21 @@ Also, consider moving this to its own document on the wiki? It seems too long.
 
     if (x)
         y;
+    ```
+
+- Use [range-based for loops](https://en.cppreference.com/w/cpp/language/range-for) wherever possible (all [std](https://en.cppreference.com/w/cpp/container) containers support it):
+    ```cpp
+    std::vector<int> vec; // Example std container
+
+    // Bad:
+    for (std::vector<int>::iterator it = vec.begin(); it != vec.end(); it++)
+
+    // Good:
+    for (const auto& v : vec)
+    for (const int& v : vec)
+
+    // There are situations where you must use old style loops, in this case use `auto`
+    for (auto it = vec.begin(); it != vec.end(); it++)
     ```
 
 -   Put `#pragma once` preprocessor directive next to the copyright
