@@ -75,6 +75,10 @@ Also, consider moving this to its own document on the wiki? It seems too long.
     for (const auto& v : vec)
     for (const int& v : vec)
 
+    // In case of maps you can use structured binding:
+    std::map<std::string, int> myMap;
+    for (const auto& [k, v] : myMap)
+
     // There are situations where you must use old style loops, in this case use `auto`
     for (auto it = vec.begin(); it != vec.end(); it++)
     ```
