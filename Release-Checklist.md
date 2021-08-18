@@ -53,7 +53,7 @@ This section is incomplete.
 - Once the update has begun distribution, push tags to the repo
 - Create release on GitHub, with binary upload as well as a link to the news post. A summary is good as well.
 - [Bump wiki version](https://wiki.multitheftauto.com/index.php?title=Template:Current_Version&action=edit)
-- Update [linux.mtasa.com](https://linux.mtasa.com/) static version text
+- Update [linux.mtasa.com](https://linux.mtasa.com/) static version text, and the new files must be uploaded to the server as well
 
 ### Social Media
 
