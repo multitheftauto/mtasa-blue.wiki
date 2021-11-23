@@ -6,7 +6,7 @@ Specific development pages can also be found at our main wiki:
   * [Compiling the server on Mac OS X](https://wiki.multitheftauto.com/wiki/Building_MTASA_Server_on_Mac_OS_X)
   * [Compiling the server on GNU/Linux](https://wiki.multitheftauto.com/wiki/Building_MTASA_Server_on_GNU_Linux)
 
-If you want to post general ideas or discuss topics with other community members, please feel free to visit [Discord](https://discord.com/invite/mtasa) or the [forums](https://forum.mtasa.com).
+If you want to post general ideas or discuss topics with other community members, please feel free to visit [Discord](https://discord.com/invite/mtasa) or the [forums](https://forum.mtasa.com). We still run [IRC](https://mtasa.com/irc.html) but we've migrated to Discord a few years ago, so you can probably reach us better on Discord or forums.
 
 ## Milestones
 
