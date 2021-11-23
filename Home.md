@@ -13,4 +13,4 @@ If you want to post general ideas or discuss topics with other community members
 [Current list of milestones](https://github.com/multitheftauto/mtasa-blue/milestones).
 
 * **[Backlog](https://github.com/multitheftauto/mtasa-blue/milestone/4)**: this is a long running milestone to track work not yet planned for a specific release. Only add this milestone once you've confirmed that the issue exists, or once a proposal has been accepted.
-* **Version** (e.g. [1.5.8](https://github.com/multitheftauto/mtasa-blue/milestone/2)): this milestone should be an accurate depiction of what will make it into the release. Stretch goals are fine, too; just use your best judgement. If there's a bug or feature you think should really be added in an upcoming version, assign this milestone.
+* **Version** (e.g. [1.5.9](https://github.com/multitheftauto/mtasa-blue/milestone/7)): this milestone should be an accurate depiction of what will make it into the release. Stretch goals are fine, too; just use your best judgement. If there's a bug or feature you think should really be added in an upcoming version, assign this milestone.
