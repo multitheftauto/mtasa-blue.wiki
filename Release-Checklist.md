@@ -57,7 +57,7 @@ This section is incomplete.
 - [Bump wiki version](https://wiki.multitheftauto.com/index.php?title=Template:Current_Version&action=edit)
 - Update [linux.mtasa.com](https://linux.mtasa.com/) static version text, and the new files must be uploaded to the server as well
 - If releasing a new major or minor (vX, vX.Y), make sure to check that our tools support it, e.g: https://github.com/multitheftauto/mtadiag/blob/master/src/Diag.cpp#L445-L504
-- Only single digit version numbers (x.x.x) are supported
+- Only single digit version numbers (vX.Y.Z) are supported
 
 ### Social Media
 
