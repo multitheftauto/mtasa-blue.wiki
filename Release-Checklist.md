@@ -5,7 +5,6 @@
 - Ensure GitHub milestone is emptied, moving over to backlog accordingly
 - Revert volatile features/changes
 - [Make sure all new functions are added to `CResourceChecker.Data.h`](https://github.com/multitheftauto/mtasa-blue/wiki/Lua-API#how-to-add-a-new-lua-definition)
-- Update Pootle templates by uploading the translation file to [Pootle](https://pootle.mtasa.com/templates/client/) after building it with `build_gettext_catalog.exe` (preferably while working on the release and not on release day...)
 - Merge in new translations pull request
 - Regenerate main menu images (script to be added to repo)
 - Run clang format on the whole codebase and add that commit to /.git-blame-ignore-revs
