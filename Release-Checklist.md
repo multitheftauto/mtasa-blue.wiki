@@ -74,6 +74,7 @@ Publish forum news post! (It's okay if you are off by a little.)
 - Post on [ModDB](https://www.moddb.com/mods/multi-theft-auto-san-andreas)
 - Post on [Steam](https://steamcommunity.com/groups/mta)
 - Post on [Reddit](https://www.reddit.com/r/MultiTheftAuto/)
+- Post on [LinkedIn](https://www.linkedin.com/company/multitheftauto/)
 
 ## Post-release
 
