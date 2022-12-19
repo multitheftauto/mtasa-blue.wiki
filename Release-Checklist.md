@@ -8,16 +8,19 @@
 - Merge in new translations pull request
 - Regenerate localized main menu images (todo(patrik): script to be added to repo)
 - Run [win-apply-clang-format.bat](https://github.com/multitheftauto/mtasa-blue/blob/master/utils/win-apply-clang-format.bat) on the whole codebase and add that commit to [.git-blame-ignore-revs](https://github.com/multitheftauto/mtasa-blue/blob/master/.git-blame-ignore-revs)
+- Update credits, including vendors
+- Update vendor packages
+- 
 
 ### News post, changelog and documentation
 
 - Draft up news article, share on forum
 - Go through log (`git log 1.5.9...master`, where `1.5.9` is the most recently released) and, on the changelog:
     - Note down nice new features
-    - Note down nice bugfixes
+    - Note down nice bug fixes
     - Note down any community contributor (commit authors)
 - Go through list of features and do a once over for functionality tests
-- Ensure all new functions or changes have been documented on wiki.mtasa.com
+- Ensure all new functions or changes have been documented on wiki.multitheftauto.com
 - Add highlights to the news post
 - Update your forum draft, asking for final feedback
 - **Await approval** of news post
@@ -41,7 +44,7 @@ This section is incomplete.
 ### Code
 
 - Make sure your local copy of `master` branch is up to date
-- Bump version in code (e.g. https://github.com/multitheftauto/mtasa-blue/commit/0017cec99b0c90ac1ee37d47f14798b010c5928a and https://github.com/multitheftauto/mtasa-blue/commit/58b6598e9e0b7dca7156d03f9d60ff6ef2080c50)
+- Bump version in code (e.g. https://github.com/multitheftauto/mtasa-blue/commit/0017cec99b0c90ac1ee37d47f14798b010c5928a and https://github.com/multitheftauto/mtasa-blue/commit/58b6598e9e0b7dca7156d03f9d60ff6ef2080c50) and main menu (if vX or vX.Y)
 
 **Once distribution has begun**
 
