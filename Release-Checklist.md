@@ -75,13 +75,14 @@ Publish forum news post! (It's okay if you are off by a little.)
 - Post on [Steam](https://steamcommunity.com/groups/mta)
 - Post on [Reddit](https://www.reddit.com/r/MultiTheftAuto/)
 - Post on [LinkedIn](https://www.linkedin.com/company/multitheftauto/)
+- Livestream on Twitch if you feel like it
 
 ## Post-release
 
 - Go to your kitchen and get a nice glass of water, because keeping hydrated is important.
 - Pat yourself and the rest of the team on the back.
 - Keep an eye out for complaints to make sure you haven't made a mistake and pushed something catastrophic.
-- Don’t feel bad about bugs you introduced as all software has flaws. It happens.
+- Don't feel bad about bugs you introduced as all software has flaws. It happens.
 - Work towards the next release!
 
 -------
