@@ -75,7 +75,7 @@ Publish forum news post! (It's okay if you are off by a little.)
 - Post on [Steam](https://steamcommunity.com/groups/mta)
 - Post on [Reddit](https://www.reddit.com/r/MultiTheftAuto/)
 - Post on [LinkedIn](https://www.linkedin.com/company/multitheftauto/)
-- Livestream on Twitch if you feel like it
+- Livestream on [Twitch](https://www.twitch.tv/mtaqa) if you're up for it
 
 ## Post-release
 
