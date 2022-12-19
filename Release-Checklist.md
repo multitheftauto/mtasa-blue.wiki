@@ -55,7 +55,7 @@ This section is incomplete.
 - Once the update has begun distribution, push tags to the repo
 - Create release on GitHub, with binary upload as well as a link to the news post. A summary is good as well.
 - [Bump wiki version](https://wiki.multitheftauto.com/index.php?title=Template:Current_Version&action=edit)
-- Update [linux.mtasa.com](https://linux.mtasa.com/) static version text, and the new files must be uploaded to the server as well
+- Update [linux.multitheftauto.com](https://linux.multitheftauto.com/) static version text, and the new files must be handled through https://github.com/multitheftauto/linux.multitheftauto.com
 - If releasing a new major or minor (vX, vX.Y), make sure to check that our backends and tools support it, e.g: https://github.com/multitheftauto/mtadiag/blob/master/src/Diag.cpp#L445-L504
 - Only single digit version numbers (vX.Y.Z) are supported
 
@@ -81,4 +81,4 @@ Publish forum news post! (It's okay if you are off by a little.)
 - Work towards the next release!
 
 -------
-_Authors: qaisjp_
+_Authors: qaisjp, patrikjuvonen_
