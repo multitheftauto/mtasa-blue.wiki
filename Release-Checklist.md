@@ -41,13 +41,11 @@ This section is incomplete.
 
 ### Code
 
-- Make sure your local copies of branches `master` and `release/xp-vista` are up to date
-- Bump version in code (e.g. https://github.com/multitheftauto/mtasa-blue/commit/0017cec99b0c90ac1ee37d47f14798b010c5928a)
-- Merge `master` into `xp-vista` (`git merge master`)
+- Make sure your local copy of `master` branch is up to date
+- Bump version in code (e.g. https://github.com/multitheftauto/mtasa-blue/commit/0017cec99b0c90ac1ee37d47f14798b010c5928a and https://github.com/multitheftauto/mtasa-blue/commit/58b6598e9e0b7dca7156d03f9d60ff6ef2080c50)
 
 **Once distribution has begun**
 
-- Tag `xp-vista` using `git tag 1.5.8-xp-vista release/xp-vista` followed by `git push origin 1.5.8-xp-vista` (this must go first so that it is not on top of the list)
 - Tag mainline using `git tag 1.5.8 master` and push using `git push origin 1.5.8`
 
 ### Operations
