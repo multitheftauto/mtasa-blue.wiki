@@ -69,8 +69,8 @@ Publish forum news post! (It's okay if you are off by a little.)
 
 **After distribution has begun**
 - Announce on Discord (use @everyone and also publish to other guilds)
-- Post on [Facebook](https://www.facebook.com/multitheftauto/) (this might be linked to twitter)
-- Post on [Twitter](https://twitter.com/mtaqa) (this might be linked to facebook)
+- Post on [Facebook](https://www.facebook.com/multitheftauto/)
+- Post on [Twitter](https://twitter.com/mtaqa)
 - Post on [ModDB](https://www.moddb.com/mods/multi-theft-auto-san-andreas)
 - Post on [Steam](https://steamcommunity.com/groups/mta)
 
