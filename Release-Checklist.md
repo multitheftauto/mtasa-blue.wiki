@@ -7,12 +7,12 @@
 - [Make sure all new functions are added to `CResourceChecker.Data.h`](https://github.com/multitheftauto/mtasa-blue/wiki/Lua-API#how-to-add-a-new-lua-definition)
 - Merge in new translations pull request
 - Regenerate localized main menu images (todo(patrik): script to be added to repo)
-- Run [win-apply-clang-format.bat](https://github.com/multitheftauto/mtasa-blue/blob/master/utils/win-apply-clang-format.bat) on the whole codebase and add that commit to [/.git-blame-ignore-revs](https://github.com/multitheftauto/mtasa-blue/blob/master/.git-blame-ignore-revs)
+- Run [win-apply-clang-format.bat](https://github.com/multitheftauto/mtasa-blue/blob/master/utils/win-apply-clang-format.bat) on the whole codebase and add that commit to [.git-blame-ignore-revs](https://github.com/multitheftauto/mtasa-blue/blob/master/.git-blame-ignore-revs)
 
 ### News post, changelog and documentation
 
 - Draft up news article, share on forum
-- Go through log (`git log 1.5.5...master`, where `1.5.5` is the most recently released) and, on the changelog:
+- Go through log (`git log 1.5.9...master`, where `1.5.9` is the most recently released) and, on the changelog:
     - Note down nice new features
     - Note down nice bugfixes
     - Note down any community contributor (commit authors)
