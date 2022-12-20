@@ -10,6 +10,7 @@
 - Run [win-apply-clang-format.bat](https://github.com/multitheftauto/mtasa-blue/blob/master/utils/win-apply-clang-format.bat) on the whole codebase and add that commit to [.git-blame-ignore-revs](https://github.com/multitheftauto/mtasa-blue/blob/master/.git-blame-ignore-revs)
 - Update credits (new contributors, any changes, vendors)
 - Update vendor packages from upstreams
+- Grant contributor roles accordingly if not up to date
 
 ### News post, changelog and documentation
 
