@@ -13,6 +13,7 @@
 
 ### News post, changelog and documentation
 
+- Lock a good date and time for release beforehand. Ideally once a year around the same time.
 - Draft up news article, share on forum
 - Go through log (`git log 1.5.9...master`, where `1.5.9` is the most recently released) and, on the changelog:
     - Note down nice new features
@@ -51,7 +52,6 @@ This section is incomplete.
 
 ### Operations
 
-- Lock a good date and time beforehand. Ideally once a year around the same time.
 - Ping all relevant team members and staff.
 - Wait for build server, or trigger it yourself.
 - Bump on nightly update server.
