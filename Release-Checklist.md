@@ -8,8 +8,8 @@
 - QA new translations pull request, make adjustments and merge if good to go
 - Regenerate localized main menu images and commit to repo (todo(patrik): script to be added to repo)
 - Run [win-apply-clang-format.bat](https://github.com/multitheftauto/mtasa-blue/blob/master/utils/win-apply-clang-format.bat) on the whole codebase and add that commit to [.git-blame-ignore-revs](https://github.com/multitheftauto/mtasa-blue/blob/master/.git-blame-ignore-revs)
-- Update credits, including vendors
-- Update vendor packages
+- Update credits (new contributors, any changes, vendors)
+- Update vendor packages from upstreams
 
 ### News post, changelog and documentation
 
