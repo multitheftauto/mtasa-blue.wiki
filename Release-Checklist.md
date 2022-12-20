@@ -52,7 +52,7 @@ This section is incomplete.
 
 ### Operations
 
-- Lock a good date and time beforehand.
+- Lock a good date and time beforehand. Ideally once a year around the same time.
 - Ping all relevant team members and staff.
 - Wait for build server, or trigger it yourself.
 - Bump on nightly update server.
