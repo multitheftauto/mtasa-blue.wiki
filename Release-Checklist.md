@@ -5,7 +5,7 @@
 - Ensure GitHub milestone is emptied, moving over to backlog accordingly
 - Revert volatile features/changes
 - [Make sure all new functions are added to `CResourceChecker.Data.h`](https://github.com/multitheftauto/mtasa-blue/wiki/Lua-API#how-to-add-a-new-lua-definition)
-- Merge in new translations pull request
+- QA new translations pull request, make adjustments and merge if good to go
 - Regenerate localized main menu images (todo(patrik): script to be added to repo)
 - Run [win-apply-clang-format.bat](https://github.com/multitheftauto/mtasa-blue/blob/master/utils/win-apply-clang-format.bat) on the whole codebase and add that commit to [.git-blame-ignore-revs](https://github.com/multitheftauto/mtasa-blue/blob/master/.git-blame-ignore-revs)
 - Update credits, including vendors
