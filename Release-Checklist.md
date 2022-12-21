@@ -49,7 +49,7 @@ This section is incomplete.
 
 **Once distribution has begun**
 
-- Tag mainline using `git tag 1.5.8 master` and push using `git push origin 1.5.8`
+- Tag mainline using `git tag 1.6.0 master` and push using `git push origin 1.6.0`
 
 ### Operations
 
