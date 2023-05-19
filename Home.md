@@ -1,7 +1,6 @@
 Our [full documentation wiki](https://wiki.multitheftauto.com/) contains manuals for the Server and Client, as well as full documentation of all scripting functions and events for the Lua scripting engine. However, we do host some development related pages here.
 
 Specific development pages can also be found at our main wiki:
-  * [Coding Guidelines](https://wiki.multitheftauto.com/wiki/Coding_guidelines)
   * [Compiling the client/server on Windows](https://wiki.multitheftauto.com/wiki/Compiling_MTASA)
   * [Compiling the server on Mac OS X](https://wiki.multitheftauto.com/wiki/Building_MTASA_Server_on_Mac_OS_X)
   * [Compiling the server on GNU/Linux](https://wiki.multitheftauto.com/wiki/Building_MTASA_Server_on_GNU_Linux)
