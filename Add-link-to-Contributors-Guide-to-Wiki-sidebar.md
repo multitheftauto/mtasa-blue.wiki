@@ -4,6 +4,7 @@
 [[Code Review]]  
 
 **Documentation**  
+[Contributors Guide](https://github.com/multitheftauto/mtasa-blue/blob/master/CONTRIBUTING.md#contributors-guide)<br>
 [[Style Guide]]  
 [[Lua API]]  
 [[Dev Tips]]  
