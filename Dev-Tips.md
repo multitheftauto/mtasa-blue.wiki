@@ -41,9 +41,6 @@ Now you can check from where gta function was called.
 ### Modify CCoreInterface
 Remember to add new interface methods at the end of that class, not in the middle ~ Botder
 
-### Add new element example
-
-https://github.com/CrosRoad95/mtasa-blue/commit/9e69b4e64042c9704c0f1a7104f5127a10518103
 
 ### How to find implementation of any function
 
