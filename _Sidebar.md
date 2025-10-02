@@ -8,6 +8,7 @@
 [[Style Guide]]  
 [[Lua API]]  
 [[Dev Tips]]  
+[Project Structure](https://wiki.multitheftauto.com/wiki/Coding_info#Projects_explained)
 [[BitStream]]  
 [[CAccountPassword]]  
 [[Debug Settings]]  
